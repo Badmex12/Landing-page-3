@@ -1,0 +1,144 @@
+/* ------RESET----- */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*------ROOT COLORS----*/
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f6f8fc;
+    color: #1f1f1f;
+    line-height: 1.6;
+}
+/*------NAVBAR-----*/
+nav{
+    background-color: #1e3a8a;
+    padding: 18px 25px;
+    border-radius: 12px;
+    margin: 15px;
+}
+nav h2{
+    color: white;
+    margin-bottom: 10px;
+}
+.nav-links{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+nav a{
+    color: #e5e7eb;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+
+}
+nav a:hover{
+    color: white;
+}
+/*------HERO SECTION---*/
+header{
+    text-align: center;
+    padding: 70px 20px;
+    margin: 20px;
+}
+h1{
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+header p{
+    color: #4b5563;
+    max-width: 600px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+/*-----BUTTONS (GLOBAL STYLE)----*/
+button{
+    background-color: #2563eb;
+    color: white;
+    font-size: 15px;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+button:hover{
+    background-color: #1e40af;
+    transform: translateY(-2px);
+}
+
+/*------SECTION------*/
+section{
+    background-color: white;
+    padding: 40px 25px;
+    margin: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0,0.05);
+}
+
+section h2{
+    color: #1e3a8a;
+    margin-bottom: 15px;
+}
+
+/*-----FEATURES-----*/
+.features{
+    display: flex;
+    gap: 20px;
+}
+.features div{
+    flex: 1;
+    background-color: #f9fafb;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.features div:hover{
+    transform: translateY(-5px);
+}
+
+/*----CTA-----*/
+.cta{
+    text-align: center;
+    background-color: #1e3a8a;
+    color: white;
+}
+
+.cta h2, .cta p{
+    color: white;
+    margin-bottom: 10px;
+}
+
+/*----FOOTER----*/
+.closing{
+    text-align: center;
+    background-color: #111827;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.closing p{
+    color: #d1d5db;
+}
+
+/*-----RESPONSIVE------*/
+@media (max-width: 768px){
+    .nav-links{
+        gap: 12px;
+        justify-content: center;
+    }
+   header{
+    padding: 40px 15px;
+   } 
+   .features{
+    flex-direction: column;
+   }
+}
